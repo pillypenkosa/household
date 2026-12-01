@@ -905,6 +905,17 @@ const arrList = [
 	],
 },
 {
+	id: '20220000_', date: '2022-00-00', title: 'Електронна книга', descr: 'Pocketbook', cat: { electronics: 1, },
+	keyval: [
+		{ k: 'Електронна книга' 	, v: 'Pocketbook' 				, },
+		{ k: 'Модель' 				, v: '740 Color Moon Silver' 	, },
+		{ k: 'Призначення' 			, v: 'Подарунок Лєрі на ДН' 	, },
+		{ k: 'Статус' 				, v: 'здано в ремонт' 			, },
+		{ k: 'Продавець' 			, v: 'elmir.ua' 				, href: 'https://elmir.ua/ua/ebooks/e-book_pocketbook_740_color_moon_silver_pb741-n-cis_ww.html', },
+		{ k: 'Ціна' 				, v: '~7000 грн' 				, },
+	],
+},
+{
 	id: '20210000_mask', date: '2021-00-00', title: 'Маска захисна', descr: 'Dnipro-M', cat: { tools: 1, },
 	keyval: [
 		{ k: 'Маска захисна' 	, v: 'Dnipro-M' 				, },

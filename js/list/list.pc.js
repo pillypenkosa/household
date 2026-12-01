@@ -19,7 +19,7 @@ const arrListPC = [
 
 
 {
-	id: 'pc_desktop', date: '2008-00-00', title: 'Компьютер', 
+	id: 'pc_desktop', date: '2008-00-00', title: 'PC', 
 	keyval: [
 		
 
