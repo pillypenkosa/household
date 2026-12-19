@@ -417,15 +417,20 @@ const arrList_VW_Passat_B4_AGG = [
 		{ backspace: true },
 	],
 },
+
+
+
+
+
 {
 	id: '20260209_exide', date: '2026-02-09', title: 'Акумулятор', descr: 'Exide EA 770 Premium',
 	keyval: [
 
+		{ manufacturer: 'exide', },
+		{ k: 'Модель' 		, v: 'EA 770 Premium' 	, },
 		{ mileage: 330437 },
 		{ backspace: true },
 
-		{ manufacturer: 'exide', },
-		{ k: 'Модель' 		, v: 'EA 770 Premium' 	, },
 		{ k: 'Код' 			, v: '067TE' 			, },
 		{ backspace: true },
 
@@ -444,6 +449,15 @@ const arrList_VW_Passat_B4_AGG = [
 		{ backspace: true },
 	],
 },
+
+
+
+
+
+
+
+
+
 {
 	id: '20251230_', date: '2025-12-30', title: 'Розвал-сходження ', descr: '( 330010 км )',
 	keyval: [
@@ -818,6 +832,7 @@ const arrList_VW_Passat_B4_AGG = [
 
 		{ k: 'Продавець' 			, v: '+380970950950' 	, },
 		{ k: '' 					, v: 'OLX, Львів' 		, },
+		{ k: 'Товар' 				, v: 'olx.ua' 			, href: 'https://www.olx.ua/d/uk/obyavlenie/fari-perednie-vw-passat-b4-11-93-05-97-lpvw97-para-IDNpuVP.html?srsltid=AfmBOopxLXNuszB8ltmeKPSaHFw_7kFgPVeNQ9UtFPQ3wUYoJuEnqi8i', },
 		{ k: 'Ціна' 				, v: '10300 грн' 		, },
 	],
 },
@@ -1215,16 +1230,21 @@ const arrList_VW_Passat_B4_AGG = [
 
 
 		{ k: '--- КПП' 			, v: '' 				, },
-		{ k: 'код' 				, v: 'CEW' 				, },
 		{ k: 'Тип' 				, v: '02A' 				, },
 		{ k: '' 				, v: '5-механічна' 		, },
+		
+		{ k: ' . ' 				, v: '' 				, },
+		{ k: 'код' 				, v: 'CRU' 				, },
+		{ k: 'VAG' 				, v: '02A300048K' 		, },
 
+		{ k: ' . ' 				, v: '' 				, },
+		{ k: 'код' 				, v: 'CEW' 				, },
+
+		{ k: ' . ' 				, v: '' 				, },
 		{ k: '--- інші' 		, v: '' 				, },
 		{ k: 'код' 				, v: 'CNL' 				, },
 		{ k: 'VAG' 				, v: '02A300048H' 		, },
 		
-		{ k: 'код' 				, v: 'CRU' 				, },
-		{ k: 'VAG' 				, v: '02A300048K' 		, },
 		{ backspace: true },
 
 
@@ -1254,6 +1274,27 @@ const arrList_VW_Passat_B4_AGG = [
 		{ k: 'Модель' 				, v: 'KDC-3057U' 	, },
 		{ k: 'Приклад' 				, v: 'tehnostar.com.ua' 	, href: 'https://tehnostar.com.ua/avtomagnitoly/Kenwood_KDC-3057.html?srsltid=AfmBOoqkfwMAGk5ombnhZNtB8XVTVQBNwhNx7omPMVY8mhLNRAH3Rmi5', },
 		{ k: 'Інструкція' 			, v: 'mcgrp.ru' 			, href: 'https://mcgrp.ru/files/viewer/924371/1', },
+		{ backspace: true },
+
+
+
+
+
+		{ k: '--- Акумулятор' 		, v: '' 					, },
+
+		{ manufacturer: 'exide', },
+		{ k: 'Модель' 		, v: 'EA 770 Premium' 	, },
+		{ k: 'Код' 			, v: '067TE' 			, },
+		{ k: 'Напруга' 		, v: '12 V' 			, },
+		{ k: 'Ємність' 		, v: '77 A/h' 			, },
+		{ k: 'Струм' 		, v: '760 A' 			, },
+		{ k: 'Тип' 			, v: 'SLA' 				, }, 	// SLA ( Sealed Lead Acid ) герметизована свинцево-кислотна батарея
+		{ k: 'Плюс' 		, v: 'R+ ( внизу праворуч / вгорі ліворуч )' 		, },
+		{ k: 'Габарити' 	, v: '278*175*190 мм' 	, },
+		{ k: 'Вага' 		, v: '18.7 кг' 			, },
+
+
+
 
 
 

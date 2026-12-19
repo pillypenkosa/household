@@ -18,6 +18,26 @@ const arrList = [
 
 
 {
+	id: '20261219_', date: '2026-12-19', descr: 'Dnipro-M', title: 'Шуруповерт', cat: { tools: 1, },
+	keyval: [
+		{ k: 'Шуруповерт' 		, v: 'Dnipro-M' 			, },
+		{ k: 'Модель' 			, v: 'CD-201HBC Compact' 	, },
+		{ k: '' 				, v: 'Акумуляторний' 		, },
+		{ k: '' 				, v: 'Без акумулятора' 		, },
+		{ backspace: true, },
+
+		{ shop: 'merefa_dnipro_m' },
+		{ k: 'Товар' 				, v: 'dnipro-m.ua' 							, href: 'https://dnipro-m.ua/tovar/akumulyatornij-dril-shurupovert-cd-201hbc-compact/', },
+		{ k: 'Ціна' 				, v: '2970 грн ( за 2 шт по акції )' 		, },
+	],
+},
+
+
+
+
+
+
+{
 	id: '20261119_bluetti', date: '2026-11-19', title: 'Батарея', descr: 'Bluetti B 500 K', cat: { electronics: 1, },
 	keyval: [
 
@@ -868,7 +888,7 @@ const arrList = [
 	keyval: [
 		{ k: 'Шуруповерт' 	, v: 'Dnipro-M' 	, },
 		{ k: 'Модель' 		, v: 'TD-32Q' 		, },
-		{ k: 'Продавець' 	, v: 'dnipro-m.ua' 	, href: 'https://dnipro-m.ua/tovar/drel-shurupovert-setevaya-td-32q/?tab=characteristics', },
+		{ k: 'Товар' 		, v: 'dnipro-m.ua' 	, href: 'https://dnipro-m.ua/tovar/drel-shurupovert-setevaya-td-32q/?tab=characteristics', },
 		{ backspace: true, },
 
 		{ k: 'Ціна' 		, v: '1200 грн' 	, },
@@ -880,7 +900,7 @@ const arrList = [
 		{ k: 'Болгарка' 	, v: 'Dnipro-M' 		, },
 		{ k: 'Потужність' 	, v: '960 Вт' 			, },
 		{ k: 'Продавець' 	, v: 'Dnipro-M' 		, gps: 'https://maps.app.goo.gl/qdnHx4wx36tx5AVWA', },
-		{ k: '' 			, v: 'немає на сайті' 	, },
+		{ k: 'Товар' 		, v: 'dnipro-m.ua' 		, href: 'https://dnipro-m.ua/tovar/shlifmashina-uglovaya-gl-145s/', },
 		{ backspace: true, },
 
 		{ k: 'Ціна' 		, v: '1700 грн' 		, },
@@ -916,18 +936,20 @@ const arrList = [
 	],
 },
 {
-	id: '20210000_mask', date: '2021-00-00', title: 'Маска захисна', descr: 'Dnipro-M', cat: { tools: 1, },
+	id: '20210308_mask', date: '2021-03-08', title: 'Маска захисна', descr: 'Dnipro-M', cat: { tools: 1, },
 	keyval: [
 		{ k: 'Маска захисна' 	, v: 'Dnipro-M' 				, },
 		{ k: 'Призначення' 		, v: 'для зварювальних робіт' 	, },
-		{ k: 'Продавець' 		, v: 'Dnipro-M' 		, },
+		{ k: 'Товар' 			, v: 'dnipro-m.ua' 				, href: 'https://dnipro-m.ua/tovar/svarochnaya-maska-hameleon-wm-46/', },
 	],
 },
 {
-	id: '20210000_dnipro_m', date: '2021-00-00', title: 'Апарат зварювальний', descr: 'Dnipro-M', cat: { tools: 1, },
+	id: '20210308_dnipro_m', date: '2021-03-08', title: 'Апарат зварювальний', descr: 'Dnipro-M', cat: { tools: 1, },
 	keyval: [
 		{ k: 'Апарат зварювальний' 		, v: 'Dnipro-M' 		, },
-		{ k: 'Магазин' 					, v: 'Dnipro-M' 		, },
+		{ k: 'Модель' 					, v: 'SAB-17DFB' 		, },
+		{ k: 'Товар' 					, v: 'dnipro-m.ua' 		, href: 'https://dnipro-m.ua/tovar/svarochnyj-apparat-igbt-sab-17d/', },
+
 	],
 },
 {

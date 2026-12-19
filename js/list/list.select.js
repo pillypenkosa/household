@@ -19,31 +19,25 @@ const arrListSelect = [
 
 
 
-{
-	id: 'shop_charging_station', title: 'Зарядні станції', type: 'вибір', cat: { shop: 1, },
-	keyval: [
 
 
 
-		{ k: 'Bluetti B700 ( батарея )' 			, v: 'elmir.ua ( 127000 грн )' 	, href: 'https://elmir.ua/ua/aksessuary_k_zaryadnym_stantsiyam/additional-battery-bluetti-b700-novat-7372-8wh.html', },
 
 
-		{ backspace: true },
-	],
-},
 
 
-{
-	id: 'shop_videocard', title: 'Відеокарти', type: 'вибір', cat: { shop: 1, },
-	keyval: [
 
-		{ k: 'RTX 16GB 5070Ti GigaByte' 	, v: 'elmir.ua ( 82999 грн )' 	, href: 'https://elmir.ua/ua/video_cards/graphics-card-gigabyte-pci-e-geforce-rtx5070-ti-16gb-ddr7-gv-n507twf3oc-16gd.html', },
-		{ k: 'RTX 16GB 5080 MSI' 			, v: 'elmir.ua ( 139999 грн )' 	, href: 'https://elmir.ua/ua/video_cards/graphics-card-msi-pci-e-geforce-rtx5080-16gb-ddr7-rtx-5080-16g-ventus-3x-oc.html', },
-		{ k: 'RTX 32GB 5090 MSI' 			, v: 'elmir.ua ( 440757 грн )' 	, href: 'https://elmir.ua/ua/video_cards/graphics-card-msi-pci-e-geforce-rtx5090-32gb-ddr7-rtx-5090-32g-ventus-3x-oc.html', },
 
-		{ backspace: true },
-	],
-},
+
+
+
+
+
+
+
+
+
+
 
 
 {
@@ -75,6 +69,82 @@ const arrListSelect = [
 
 
 
+
+
+
+{
+	id: 'shop_videocard', title: 'Відеокарти', type: 'вибір', cat: { shop: 1, },
+	keyval: [
+
+		{ k: 'RTX 16GB 5070Ti GigaByte' 	, v: 'elmir.ua ( 82999 грн )' 	, href: 'https://elmir.ua/ua/video_cards/graphics-card-gigabyte-pci-e-geforce-rtx5070-ti-16gb-ddr7-gv-n507twf3oc-16gd.html', },
+		{ k: 'RTX 16GB 5080 MSI' 			, v: 'elmir.ua ( 139999 грн )' 	, href: 'https://elmir.ua/ua/video_cards/graphics-card-msi-pci-e-geforce-rtx5080-16gb-ddr7-rtx-5080-16g-ventus-3x-oc.html', },
+		{ k: 'RTX 32GB 5090 MSI' 			, v: 'elmir.ua ( 440757 грн )' 	, href: 'https://elmir.ua/ua/video_cards/graphics-card-msi-pci-e-geforce-rtx5090-32gb-ddr7-rtx-5090-32g-ventus-3x-oc.html', },
+
+		{ backspace: true },
+	],
+},
+
+
+
+
+
+
+
+{
+	id: 'shop_charging_station', title: 'Зарядні станції', type: 'вибір', cat: { shop: 1, },
+	keyval: [
+
+
+
+		{ k: 'Bluetti B700 ( батарея )' 			, v: 'elmir.ua ( 127000 грн )' 	, href: 'https://elmir.ua/ua/aksessuary_k_zaryadnym_stantsiyam/additional-battery-bluetti-b700-novat-7372-8wh.html', },
+
+
+		{ backspace: true },
+	],
+},
+
+
+
+
+
+
+
+
+
+
+
+{
+	id: 'shop_dnipro_m', title: 'Dnipro-M', type: 'вибір', cat: { shop: 1, },
+	keyval: [
+
+
+
+		{ k: 'Акумулятор BP-220 ( 2 Аг )' 			, v: 'dnipro-m.ua ( 840 грн )' 		, href: 'https://dnipro-m.ua/tovar/akkumulyatornaya-batareya-k-shurupovertu-bp-220/', },
+		{ k: 'Акумулятор BP-240 ( 4 Аг )' 			, v: 'dnipro-m.ua ( 1347 грн )' 	, href: 'https://dnipro-m.ua/tovar/akkumulyatornaya-batareya-k-shurupovertu-bp-240/', },
+		{ k: 'Акумулятор BP-240N ( 4 Аг )' 			, v: 'dnipro-m.ua ( 1698 грн )' 	, href: 'https://dnipro-m.ua/tovar/akumulyatorna-batareya-bp-240n/', },
+		{ k: 'Акумулятор BP-260 ( 6 Аг )' 			, v: 'dnipro-m.ua ( 2397 грн )' 	, href: 'https://dnipro-m.ua/tovar/akkumulyatornaya-batareya-bp-260/', },
+		{ k: 'Акумулятор BP-280N ( 8 Аг )' 			, v: 'dnipro-m.ua ( 3849 грн )' 	, href: 'https://dnipro-m.ua/tovar/akumulyatorna-batareya-bp-280n/', },
+		{ k: 'Акумулятор BP-212 ( 12 Аг )' 			, v: 'dnipro-m.ua ( 4899 грн )' 	, href: 'https://dnipro-m.ua/tovar/akumulyatorna-batareya-bp-212/', },
+
+
+
+		{ k: 'Генератор інверторний бензиновий GX-30iC' 	, v: 'dnipro-m.ua ( 24690 грн )' 	, href: 'https://dnipro-m.ua/tovar/invertornij-benzinovij-generator-gx-30ic/', },
+		{ k: 'Перфоратор DHR-203 BCX' 						, v: 'dnipro-m.ua ( 6597 грн )' 	, href: 'https://dnipro-m.ua/tovar/akumulyatornij-perforator-dhr-203-bcx/', },
+		{ k: 'Пила ланцюгова DCS-201BC Dual' 				, v: 'dnipro-m.ua ( 6198 грн )' 	, href: 'https://dnipro-m.ua/tovar/akumulyatorna-lanczyugova-pila-dcs-201bc-dual/', },
+		{ k: 'Пилосос автомобільний DVA-200BC' 				, v: 'dnipro-m.ua ( 2298 грн )' 	, href: 'https://dnipro-m.ua/tovar/akumulyatornij-pilosos-dva-200bc/', },
+		{ k: 'Пристрій пусковий ( бустер ) JS-16' 			, v: 'dnipro-m.ua ( 4890 грн )' 	, href: 'https://dnipro-m.ua/tovar/puskovij-pristrij-js-16/', },
+
+
+
+
+
+
+
+
+
+		{ backspace: true },
+	],
+},
 
 
 
