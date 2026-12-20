@@ -1027,32 +1027,8 @@ const arrList_VW_Passat_B4_AGG = [
 		{ k: 'Ціна' 				, v: '~ 1100 грн за 2 л ( 2 бутилки по 1 л )' 		, },
 	],
 },
-{
-	id: '20251202_euroins', date: '2025-12-02', title: 'Страхування', descr: 'Євроінс', 
-	keyval: [
-		
-		{ k: 'Авто' 			, v: 'VW Passat B4 ( AGG )' 	,  },
-		{ k: 'д.н.з.' 			, v: 'АХ 9861 ОХ' 				,  },
-		{ k: 'vin' 				, v: 'WVWZZZ3AZSE138149' 		,  },
-		{ backspace: true },
 
-		{ k: 'Євроінс' 			, v: 'euroins.com.ua' 		,  href: 'https://euroins.com.ua/info-obovyazkove-strahuvannya-civilno-pravovoyi-vidpovidalnosti-vlasnikiv-nazemnih-transportnih-zasobiv' 	, },
-		{ k: 'МТСБУ' 			, v: 'mtsbu.ua' 			,  href: 'https://policy.mtsbu.ua/qr/policyinfo/ua?md=E8524EDF3AABE57DE318A13319CF4A9679AC3251FC89652160F57E571321BAE1' 	, },
 
-		{ k: 'Договір' 			, v: 'alfaagent.online' 	,  href: 'https://alfaagent.online/Policy?code=Q1SewwVp69tzWX55RmJT0gq3Qqw&type=9861' 	, },
-		{ k: 'Договір' 			, v: 'alfaagent.online' 	,  href: 'https://alfaagent.online/Policy/Index?code=Q1SewwVp69tzWX55RmJT0gq3Qqw&type=tdPqqspVsRInpYIMhkiutbiL9hHUnq1QqwcGRq2Qqw8QWHhOW7A%3D' 	, },
-
-		{ k: 'Поліс №' 			, v: '234231373' 			,  },
-		{ k: 'Діє до' 			, v: '2026-12-02 включно' 	,  },
-
-		{ backspace: true },
-
-		{ k: 'Продавець' 		, v: 'Олексій' 				,  },
-		{ k: 'Телефони' 		, v: '+38095-310-69-60' 	,  },
-		{ k: 'Телефони' 		, v: '+38093-702-88-68' 	,  },
-		{ k: 'Ціна' 			, v: '2941 грн' 			,  },
-	],
-},
 {
 	id: '20251201_zse001', date: '2025-12-01', title: 'Котушка запалювання', descr: '...заміна', 
 	keyval: [

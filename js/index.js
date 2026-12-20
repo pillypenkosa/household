@@ -331,6 +331,10 @@ nav.addEventListener( 'click', function( e ) {
 
 
 
+		if ( elem.dataset.id && elem.dataset.id == 'apartment' ) 
+			arrSelected = arrListApartment;
+
+
 
 		if ( elem.dataset.id && elem.dataset.id == 'bicycle' ) {
 			arrSelected = arrList.filter( k_obj => {
@@ -394,52 +398,19 @@ nav.addEventListener( 'click', function( e ) {
 			});
 		}
 
+
+
 		if ( elem.dataset.id && elem.dataset.id == 'select' ) 
 			arrSelected = arrListSelect;
 
 
-		if ( elem.dataset.id && elem.dataset.id == 'apartment' ) 
-			arrSelected = arrListApartment;
 
-
-
-
+		if ( elem.dataset.id && elem.dataset.id == 'service' ) 
+			arrSelected = arrListService;
 
 
 
 		if ( elem.dataset.id && elem.dataset.id == 'shops' ) {
-
-
-
-
-
-
-
-
-
-/*
-
-{
-	id: '20250706_', date: '2026-07-06', title: 'Захист картера двигуна', descr: '...встановлення', 
-	keyval: [
-
-		{ mileage: 330950 },
-		{ station: 'merefa_auto_service_center' 	, },
-
-		{ k: 'Захист картеру двигуна' 				, v: '' 		, },
-		{ backspace: true },
-	
-		{ shop: 'kravcov_maxym_kostyantyn' },
-		{ k: 'Дата' 						, v: '2026-06-24' 		, },
-		{ k: 'Ціна' 						, v: '3800 грн' 		, },
-	],
-},
-
-
-
-*/
-
-
 
 			let arrShops = [];
 			arrListShop.forEach( k_shop => {
@@ -475,15 +446,14 @@ nav.addEventListener( 'click', function( e ) {
 
 
 
-
-
-
 		if ( elem.dataset.id && elem.dataset.id == 'tools' ) {
 			arrSelected = arrList.filter( k_obj => {
 				if ( k_obj.cat && k_obj.cat.tools ) 
 					return true;
 			});
 		}
+
+
 
 		if ( elem.dataset.id && elem.dataset.id == 'warstore' ) {
 			arrSelected = arrList.filter( k_obj => {
@@ -492,8 +462,12 @@ nav.addEventListener( 'click', function( e ) {
 			});
 		}
 
+
+
 		if ( elem.dataset.id && elem.dataset.id == 'vw_passat_2e' ) 
 			arrSelected = arrList_VW_Passat_B4_2e;
+
+
 
 		if ( elem.dataset.id && elem.dataset.id == 'vw_passat_agg' ) 
 			arrSelected = arrList_VW_Passat_B4_AGG;

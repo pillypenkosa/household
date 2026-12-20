@@ -178,20 +178,8 @@ const arrList_VW_Passat_B4_2e = [
 		{ k: 'Ціна' 		, v: '400 грн' 							, },
 	],
 },
-{
-	id: '20250902_kniazha', date: '2025-09-02', title: 'Страхування', descr: 'Княжа', 
-	keyval: [
-		{ k: 'Страхова компанія' 	, v: 'Княжа' 			, },
-		{ k: '' 					, v: '№ EP-232080188' 	, },
-		{ k: 'Строк дії' 			, v: 'до 2026-09-02' 	, },
-		{ k: 'Поліс ОСЦПВ' 			, v: 'mtsbu.ua' 		, href: 'https://policy.mtsbu.ua/qr/policyinfo/ua?md=365E96C0034AD5A221A658ED05F25316E0DD4E77AB2EB8184950C5134E5B6D0C', },
-		{ k: '' 					, v: 'Документ для роздрукування в мережі не знайдено. Тільки pdf-файл у Телеграмі' 		,  },
-		{ k: 'Офіційний сайт' 		, v: 'kniazha.ua' 		, href: 'https://kniazha.ua/', },
-		{ k: 'Продавець' 			, v: 'Олексій' 			, gps: 'https://maps.app.goo.gl/C4XtzbJeynAiHjvz7', },
-		{ k: 'Дата' 				, v: '2025-09-02' 		, },
-		{ k: 'Ціна' 				, v: '2851 грн' 		, },
-	],
-},
+
+
 {
 	id: '20241130_filter', date: '2024-12-12', title: 'Фільтр масляний', descr: 'Kolbenschmidt ...заміна', 
 	keyval: [
@@ -261,19 +249,9 @@ const arrList_VW_Passat_B4_2e = [
 		{ k: 'Ціна' 				, v: '350 грн' 					, },
 	],
 },
-{
-	id: '20240901_alfa_garant', date: '2024-09-01', title: 'Страхування', descr: 'Альфа-Гарант', 
-	keyval: [
-		{ k: 'Страхова компанія' 	, v: 'Альфа-Гарант' 	, },
-		{ k: '' 					, v: '№ 223172258' 		, },
-		{ k: 'Строк дії' 			, v: 'до 2025-08-31' 	, },
-		{ k: 'Поліс ОСЦПВ' 			, v: 'alfagarant.com' 	, href: 'https://agent.alfagarant.com/Policy?code=q1QqwoYq2QqwJx7WXVAF7sN8pqeJNAq3Qqw&type=0534', },
-		{ k: 'Пароль' 				, v: '0534' 			, },
-		{ k: 'Сайт' 				, v: 'alfagarant.com' 	, href: 'https://alfagarant.com/', },
-		{ k: 'Продавець' 			, v: 'Олексій' 			, gps: 'https://maps.app.goo.gl/C4XtzbJeynAiHjvz7', },
-		{ k: 'Ціна' 				, v: '953 грн' 			, },
-	],
-},
+
+
+
 {
 	id: '20240303_polmostrow', date: '2024-04-01', title: 'Глушник середній', descr: 'Polmostrow ...заміна', 
 	keyval: [
