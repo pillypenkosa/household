@@ -24,9 +24,9 @@ const arrListService = [
 		{ k: 'vin' 				, v: 'WVWZZZ3AZSE138149' 		,  },
 		{ backspace: true },
 
-		{ k: 'Уніка' 			, v: 'uniqa.ua' 		,  href: 'https://uniqa.ua/' 	, },
-		{ k: 'МТСБУ' 			, v: 'mtsbu.ua' 		,  href: 'https://policy.mtsbu.ua' 	, },
+		{ k: 'МТСБУ' 			, v: 'mtsbu.ua' 				,  href: 'https://policy.mtsbu.ua/Search/ByRegNo?md=BAA6B33011438CE9F60165FDD49247659A20C7CC77F40F6582917D6820EE3907854E5CC41A9963A7DBBB9029D6113FF0664CF155B5733185EA522D90BE07DC544B6C32ACF3B62FE2A5B1CF25B0EC680FC9E4FC8C9DF9D19A15613E3A6361BDB8452DA0996F7050637FB439B58276ECFC344FE0903EC8D921E344474E98BCC1AF58AE59090DD68B5EAB734574B88EA7250418265CDE3B1D96' 	, },
 		{ k: 'Договір' 			, v: 'до 2027-12-20 включно' 	,  href: 'https://gouploader.chnls.prod.privatbank.ua/1.0/upload/expired/h0c8NUnBvsBL5RSfYSki8-W6CMF3Gn.pb' 	, },
+		{ k: 'Уніка' 			, v: 'uniqa.ua' 				,  href: 'https://uniqa.ua/' 	, },
 
 		{ backspace: true },
 
